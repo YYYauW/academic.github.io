@@ -14,7 +14,7 @@
       content="PhD student at LIESMARS, Wuhan University. Research in Earth observation satellite scheduling, operations research, reinforcement learning, and spatio-temporal analysis."
     />
     <meta property="og:type" content="website" />
-    <link rel="stylesheet" href="styles.css?v=publications-1" />
+    <link rel="stylesheet" href="styles.css?v=profile-a5cabc0" />
   </head>
   <body>
     <header class="masthead" id="top">
@@ -35,16 +35,10 @@
         <div class="profile-photo-wrap">
           <img
             class="profile-photo"
-            src="assets/avatar.jpg"
-            alt="Portrait of Wei Yao"
-            width="132"
-            height="132"
-            style="
-              display: block;
-              border-radius: 50%;
-              object-fit: cover;
-              object-position: center;
-            "
+            src="assets/wei-yao-halo.webp"
+            alt="Portrait of Wei Yao with a barcode halo"
+            width="1040"
+            height="1513"
           />
         </div>
         <h1>Wei Yao</h1>
@@ -102,120 +96,85 @@
         </section>
 
         <section class="section" id="publications">
-          <div class="section-header">
-            <h2>Publications</h2>
-            <div class="publication-links">
-              <a href="assets/wei-yao.bib" download>Download BibTeX</a>
-              <a href="https://www.researchgate.net/profile/Wei-Yao-58" target="_blank" rel="noreferrer">ResearchGate <span aria-hidden="true">↗</span></a>
+          <h2>Publications</h2>
+          <div class="journal-heading">
+            <h3 class="publication-heading" id="journal-articles">Journal articles <span aria-live="polite">(9)</span></h3>
+            <label class="author-filter" hidden>
+              <input type="checkbox" id="first-author" aria-controls="journal-list" />
+              First author only
+            </label>
+          </div>
+          <div id="journal-list">
+            <div class="publication-year">
+              <h4>2026</h4>
+              <ol class="publication-list">
+                  <li id="regional-targets">
+                    <h5><a href="https://doi.org/10.1016/j.jag.2026.105380">Regional target decomposition method for satellite resource allocation in heterogeneous remote sensing constellations</a></h5>
+                    <p class="authors">Jiaying Wang, Xin Shen, Deren Li, Zezhong Lu, <strong>Wei Yao</strong>, Tengfei Xie, Litao Li, Feng Da</p>
+                    <p class="venue"><cite>International Journal of Applied Earth Observation and Geoinformation</cite> 151, 105380</p>
+                  </li>
+                  <li id="meta-rl" data-first-author>
+                    <h5><a href="https://doi.org/10.1016/j.ast.2026.112094">Meta reinforcement learning method for dynamic mission scheduling of earth observation satellites</a></h5>
+                    <p class="authors"><strong>Wei Yao</strong>, Xin Shen, Guo Zhang, Zezhong Lu, Jiaying Wang, Gui Gao, Feng Da</p>
+                    <p class="venue"><cite>Aerospace Science and Technology</cite> 176, Part&nbsp;A, 112094</p>
+                  </li>
+              </ol>
             </div>
-          </div>
-          <h3 class="publication-heading" id="journal-articles">Journal articles <span>(9)</span></h3>
-          <div class="publication-year">
-            <h4>2026</h4>
-            <ol class="publication-list">
-                <li id="regional-targets">
-                  <h5><a href="https://doi.org/10.1016/j.jag.2026.105380">Regional target decomposition method for satellite resource allocation in heterogeneous remote sensing constellations</a></h5>
-                  <p class="authors">Jiaying Wang, Xin Shen, Deren Li, Zezhong Lu, <strong>Wei Yao</strong>, Tengfei Xie, Litao Li, Feng Da</p>
-                  <p class="venue"><cite>International Journal of Applied Earth Observation and Geoinformation</cite> 151, 105380</p>
-                  <div class="publication-links">
-                    <a href="https://doi.org/10.1016/j.jag.2026.105380" title="10.1016/j.jag.2026.105380">DOI</a>
-                    <a href="https://www.researchgate.net/publication/408281069_Regional_target_decomposition_method_for_satellite_resource_allocation_in_heterogeneous_remote_sensing_constellations">ResearchGate</a>
-                  </div>
-                </li>
-                <li id="meta-rl">
-                  <h5><a href="https://doi.org/10.1016/j.ast.2026.112094">Meta reinforcement learning method for dynamic mission scheduling of earth observation satellites</a></h5>
-                  <p class="authors"><strong>Wei Yao</strong>, Xin Shen, Guo Zhang, Zezhong Lu, Jiaying Wang, Gui Gao, Feng Da</p>
-                  <p class="venue"><cite>Aerospace Science and Technology</cite> 176, Part&nbsp;A, 112094</p>
-                  <div class="publication-links">
-                    <a href="https://doi.org/10.1016/j.ast.2026.112094" title="10.1016/j.ast.2026.112094">DOI</a>
-                    <a href="https://www.researchgate.net/publication/401682401_Meta_Reinforcement_Learning_Method_for_Dynamic_Mission_Scheduling_of_Earth_Observation_Satellites">ResearchGate</a>
-                    <a href="#meta-rl-preprint">2025 preprint</a>
-                  </div>
-                </li>
-            </ol>
-          </div>
-          <div class="publication-year">
-            <h4>2025</h4>
-            <ol class="publication-list">
-                <li id="sar-gray">
-                  <h5><a href="https://doi.org/10.3390/rs17091607">A Multi-Objective Gray Consistency Correction Method for Mosaicking Regional SAR Intensity Images with Brightness Anomalies</a></h5>
-                  <p class="authors">Jiaying Wang, Xin Shen, Deren Li, Litao Li, Yonghua Jiang, Jun Pan, Zezhong Lu, <strong>Wei Yao</strong></p>
-                  <p class="venue"><cite>Remote Sensing</cite> 17(9), 1607</p>
-                  <div class="publication-links">
-                    <a href="https://doi.org/10.3390/rs17091607" title="10.3390/rs17091607">DOI</a>
-                    <a href="https://www.researchgate.net/publication/391344715_A_Multi-Objective_Gray_Consistency_Correction_Method_for_Mosaicking_Regional_SAR_Intensity_Images_with_Brightness_Anomalies">ResearchGate</a>
-                  </div>
-                </li>
-                <li id="spiking-ppo">
-                  <h5><a href="https://doi.org/10.1016/j.swevo.2025.101867">A spiking neural network based proximal policy optimization method for multi-point imaging mission scheduling of earth observation satellite</a></h5>
-                  <p class="authors"><strong>Wei Yao</strong>, Xin Shen, Guo Zhang, Zezhong Lu, Jiaying Wang, Yanjie Song, Zhiwei Li</p>
-                  <p class="venue"><cite>Swarm and Evolutionary Computation</cite> 94, 101867</p>
-                  <div class="publication-links">
-                    <a href="https://doi.org/10.1016/j.swevo.2025.101867" title="10.1016/j.swevo.2025.101867">DOI</a>
-                    <a href="https://www.researchgate.net/publication/388594120_A_spiking_neural_network_based_proximal_policy_optimization_method_for_multi-point_imaging_mission_scheduling_of_earth_observation_satellite">ResearchGate</a>
-                  </div>
-                </li>
-                <li id="multistrip-sar">
-                  <h5><a href="https://doi.org/10.1109/TGRS.2024.3513483">Multistrip Stitching Imaging Mission Planning Method for SAR Satellite Regional Mapping Considering Onboard Energy Consumption</a></h5>
-                  <p class="authors">Xin Shen, Zezhong Lu, Litao Li, Yaxin Chen, Xufei Li, Jiaying Wang, <strong>Wei Yao</strong></p>
-                  <p class="venue"><cite>IEEE Transactions on Geoscience and Remote Sensing</cite> 63, 1–13 · Online in December 2024</p>
-                  <div class="publication-links">
-                    <a href="https://doi.org/10.1109/TGRS.2024.3513483" title="10.1109/TGRS.2024.3513483">DOI</a>
-                    <a href="https://www.researchgate.net/publication/386585307_Multistrip_Stitching_Imaging_Mission_Planning_Method_for_SAR_Satellite_Regional_Mapping_Considering_Onboard_Energy_Consumption">ResearchGate</a>
-                  </div>
-                </li>
-            </ol>
-          </div>
-          <div class="publication-year">
-            <h4>2024</h4>
-            <ol class="publication-list">
-                <li id="super-agile">
-                  <h5><a href="https://doi.org/10.1016/j.jag.2024.103968">Super-agile satellites imaging mission planning method considering degradation of image MTF in dynamic imaging</a></h5>
-                  <p class="authors">Zezhong Lu, Xin Shen, Deren Li, Shaoyuan Cheng, Jiaying Wang, <strong>Wei Yao</strong></p>
-                  <p class="venue"><cite>International Journal of Applied Earth Observation and Geoinformation</cite> 131, 103968</p>
-                  <div class="publication-links">
-                    <a href="https://doi.org/10.1016/j.jag.2024.103968" title="10.1016/j.jag.2024.103968">DOI</a>
-                    <a href="https://www.researchgate.net/publication/381462155_Super-agile_satellites_imaging_mission_planning_method_considering_degradation_of_image_MTF_in_dynamic_imaging">ResearchGate</a>
-                  </div>
-                </li>
-            </ol>
-          </div>
-          <div class="publication-year">
-            <h4>2023</h4>
-            <ol class="publication-list">
-                <li id="taxi-equality">
-                  <h5><a href="https://doi.org/10.12082/dqxxkx.2023.220843">Equality of Public Taxi Service in Xiamen City</a></h5>
-                  <p class="authors"><strong>Wei Yao</strong>, Zhiyuan Zhao, Sheng Wu</p>
-                  <p class="venue"><cite>Journal of Geo-information Science</cite> 25(8), 1637–1654 · In Chinese</p>
-                  <div class="publication-links">
-                    <a href="https://doi.org/10.12082/dqxxkx.2023.220843" title="10.12082/dqxxkx.2023.220843">DOI</a>
-                    <a href="https://www.researchgate.net/publication/383823704_Equality_of_Public_Taxi_Service_in_Xiamen_City">ResearchGate</a>
-                  </div>
-                </li>
-                <li id="taxi-scheduling">
-                  <h5><a href="https://doi.org/10.1016/j.jtrangeo.2023.103544">Identifying the collaborative scheduling areas between ride-hailing and traditional taxi services based on vehicle trajectory data</a></h5>
-                  <p class="authors">Zhiyuan Zhao, <strong>Wei Yao</strong>, Sheng Wu, Xiping Yang, Qunyong Wu, Zhixiang Fang</p>
-                  <p class="venue"><cite>Journal of Transport Geography</cite> 107, 103544</p>
-                  <div class="publication-links">
-                    <a href="https://doi.org/10.1016/j.jtrangeo.2023.103544" title="10.1016/j.jtrangeo.2023.103544">DOI</a>
-                    <a href="https://www.researchgate.net/publication/368270479_Identifying_the_collaborative_scheduling_areas_between_ride-hailing_and_traditional_taxi_services_based_on_vehicle_trajectory_data">ResearchGate</a>
-                  </div>
-                </li>
-            </ol>
-          </div>
-          <div class="publication-year">
-            <h4>2022</h4>
-            <ol class="publication-list">
-                <li id="interday-stability">
-                  <h5><a href="https://doi.org/10.3390/ijgi11120590">Interday Stability of Taxi Travel Flow in Urban Areas</a></h5>
-                  <p class="authors">Ping Tu, <strong>Wei Yao</strong>, Zhiyuan Zhao, Pengzhou Wang, Sheng Wu, Zhixiang Fang</p>
-                  <p class="venue"><cite>ISPRS International Journal of Geo-Information</cite> 11(12), 590</p>
-                  <div class="publication-links">
-                    <a href="https://doi.org/10.3390/ijgi11120590" title="10.3390/ijgi11120590">DOI</a>
-                    <a href="https://www.researchgate.net/publication/365735745_Interday_Stability_of_Taxi_Travel_Flow_in_Urban_Areas">ResearchGate</a>
-                  </div>
-                </li>
-            </ol>
+            <div class="publication-year">
+              <h4>2025</h4>
+              <ol class="publication-list">
+                  <li id="sar-gray">
+                    <h5><a href="https://doi.org/10.3390/rs17091607">A Multi-Objective Gray Consistency Correction Method for Mosaicking Regional SAR Intensity Images with Brightness Anomalies</a></h5>
+                    <p class="authors">Jiaying Wang, Xin Shen, Deren Li, Litao Li, Yonghua Jiang, Jun Pan, Zezhong Lu, <strong>Wei Yao</strong></p>
+                    <p class="venue"><cite>Remote Sensing</cite> 17(9), 1607</p>
+                  </li>
+                  <li id="spiking-ppo" data-first-author>
+                    <h5><a href="https://doi.org/10.1016/j.swevo.2025.101867">A spiking neural network based proximal policy optimization method for multi-point imaging mission scheduling of earth observation satellite</a></h5>
+                    <p class="authors"><strong>Wei Yao</strong>, Xin Shen, Guo Zhang, Zezhong Lu, Jiaying Wang, Yanjie Song, Zhiwei Li</p>
+                    <p class="venue"><cite>Swarm and Evolutionary Computation</cite> 94, 101867</p>
+                  </li>
+                  <li id="multistrip-sar">
+                    <h5><a href="https://doi.org/10.1109/TGRS.2024.3513483">Multistrip Stitching Imaging Mission Planning Method for SAR Satellite Regional Mapping Considering Onboard Energy Consumption</a></h5>
+                    <p class="authors">Xin Shen, Zezhong Lu, Litao Li, Yaxin Chen, Xufei Li, Jiaying Wang, <strong>Wei Yao</strong></p>
+                    <p class="venue"><cite>IEEE Transactions on Geoscience and Remote Sensing</cite> 63, 1–13 · Online in December 2024</p>
+                  </li>
+              </ol>
+            </div>
+            <div class="publication-year">
+              <h4>2024</h4>
+              <ol class="publication-list">
+                  <li id="super-agile">
+                    <h5><a href="https://doi.org/10.1016/j.jag.2024.103968">Super-agile satellites imaging mission planning method considering degradation of image MTF in dynamic imaging</a></h5>
+                    <p class="authors">Zezhong Lu, Xin Shen, Deren Li, Shaoyuan Cheng, Jiaying Wang, <strong>Wei Yao</strong></p>
+                    <p class="venue"><cite>International Journal of Applied Earth Observation and Geoinformation</cite> 131, 103968</p>
+                  </li>
+              </ol>
+            </div>
+            <div class="publication-year">
+              <h4>2023</h4>
+              <ol class="publication-list">
+                  <li id="taxi-equality" data-first-author>
+                    <h5><a href="https://doi.org/10.12082/dqxxkx.2023.220843">Equality of Public Taxi Service in Xiamen City</a></h5>
+                    <p class="authors"><strong>Wei Yao</strong>, Zhiyuan Zhao, Sheng Wu</p>
+                    <p class="venue"><cite>Journal of Geo-information Science</cite> 25(8), 1637–1654 · In Chinese</p>
+                  </li>
+                  <li id="taxi-scheduling">
+                    <h5><a href="https://doi.org/10.1016/j.jtrangeo.2023.103544">Identifying the collaborative scheduling areas between ride-hailing and traditional taxi services based on vehicle trajectory data</a></h5>
+                    <p class="authors">Zhiyuan Zhao, <strong>Wei Yao</strong>, Sheng Wu, Xiping Yang, Qunyong Wu, Zhixiang Fang</p>
+                    <p class="venue"><cite>Journal of Transport Geography</cite> 107, 103544</p>
+                  </li>
+              </ol>
+            </div>
+            <div class="publication-year">
+              <h4>2022</h4>
+              <ol class="publication-list">
+                  <li id="interday-stability">
+                    <h5><a href="https://doi.org/10.3390/ijgi11120590">Interday Stability of Taxi Travel Flow in Urban Areas</a></h5>
+                    <p class="authors">Ping Tu, <strong>Wei Yao</strong>, Zhiyuan Zhao, Pengzhou Wang, Sheng Wu, Zhixiang Fang</p>
+                    <p class="venue"><cite>ISPRS International Journal of Geo-Information</cite> 11(12), 590</p>
+                  </li>
+              </ol>
+            </div>
           </div>
           <h3 class="publication-heading" id="preprints">Preprints &amp; working papers <span>(2)</span></h3>
           <div class="publication-year">
@@ -225,11 +184,6 @@
                   <h5><a href="https://doi.org/10.36227/techrxiv.175022173.30752200/v1">Meta Reinforcement Learning Method for Dynamic Mission Scheduling of Earth Observation Satellites</a></h5>
                   <p class="authors"><strong>Wei Yao</strong>, Xin Shen, Guo Zhang, Zezhong Lu, Jiaying Wang, Gui Gao</p>
                   <p class="venue"><cite>TechRxiv</cite> · Preprint</p>
-                  <div class="publication-links">
-                    <a href="https://doi.org/10.36227/techrxiv.175022173.30752200/v1" title="10.36227/techrxiv.175022173.30752200/v1">DOI</a>
-                    <a href="https://www.researchgate.net/publication/392768629_Meta_Reinforcement_Learning_Method_for_Dynamic_Mission_Scheduling_of_Earth_Observation_Satellites_Meta_Reinforcement_Learning_Method_for_Dynamic_Mission_Scheduling_of_Earth_Observation_Satellites">ResearchGate</a>
-                    <a href="#meta-rl">2026 journal article</a>
-                  </div>
                 </li>
             </ol>
           </div>
@@ -240,10 +194,6 @@
                   <h5><a href="https://doi.org/10.2139/ssrn.4004985">Identifying the Collaborative Areas of Ride-Hailing and Traditional Taxi Services Based on Vehicle Trajectory Data</a></h5>
                   <p class="authors">Zhiyuan Zhao, <strong>Wei Yao</strong>, Pengzhou Wang, Sheng Wu, Qunyong Wu, Lina Fang, Zhixiang Fang</p>
                   <p class="venue"><cite>SSRN Electronic Journal</cite> · Working paper</p>
-                  <div class="publication-links">
-                    <a href="https://doi.org/10.2139/ssrn.4004985" title="10.2139/ssrn.4004985">DOI</a>
-                    <a href="https://www.researchgate.net/publication/357738441_Identifying_the_Collaborative_Areas_of_Ride-Hailing_and_Traditional_Taxi_Services_Based_on_Vehicle_Trajectory_Data">ResearchGate</a>
-                  </div>
                 </li>
             </ol>
           </div>
@@ -255,11 +205,6 @@
                   <h5><a href="https://doi.org/10.5281/zenodo.17724849">Dynamic Mission Dataset for Earth-Observation Satellite Scheduling</a></h5>
                   <p class="authors"><strong>Wei Yao</strong>, Xin Shen, Guo Zhang, Zezhong Lu, Jiaying Wang</p>
                   <p class="venue"><cite>Zenodo</cite> · Dataset</p>
-                  <div class="publication-links">
-                    <a href="https://doi.org/10.5281/zenodo.17724849" title="10.5281/zenodo.17724849">DOI</a>
-                    <a href="https://www.researchgate.net/publication/398374988_Dynamic_Mission_Dataset_for_Earth-Observation_Satellite_Scheduling">ResearchGate</a>
-                    <a href="https://github.com/YYYauW/DynamicMission">GitHub</a>
-                  </div>
                 </li>
             </ol>
           </div>
@@ -277,11 +222,6 @@
               <strong>Learning-based optimization.</strong>
               Meta reinforcement learning, proximal policy optimization, and
               spiking neural networks for scheduling decisions.
-            </li>
-            <li>
-              <strong>SAR regional mapping.</strong>
-              Multi-strip stitching, energy-aware imaging, and radiometric
-              consistency correction.
             </li>
             <li>
               <strong>Spatio-temporal mobility analysis.</strong>
@@ -337,6 +277,54 @@
 
     <script>
       document.getElementById("year").textContent = new Date().getFullYear();
+
+      const filter = document.getElementById("first-author");
+      const journals = document.getElementById("journal-list");
+      const articles = journals.querySelectorAll("li");
+      const count = document.querySelector("#journal-articles span");
+      const years = journals.querySelectorAll(".publication-year");
+
+      function showArticles(firstOnly) {
+        filter.checked = firstOnly;
+        let visible = 0;
+        for (const article of articles) {
+          article.hidden = firstOnly && !article.hasAttribute("data-first-author");
+          if (!article.hidden) visible++;
+        }
+        for (const year of years) {
+          year.hidden = !year.querySelector("li:not([hidden])");
+        }
+        count.textContent = firstOnly ? "(" + visible + " of " + articles.length + ")" : "(" + visible + ")";
+      }
+
+      function setAuthorFilter(firstOnly) {
+        const url = new URL(location.href);
+        if (firstOnly) url.searchParams.set("author", "first");
+        else url.searchParams.delete("author");
+        if (firstOnly && journals.querySelector("li:target:not([data-first-author])")) {
+          url.hash = "journal-articles";
+        }
+        history.replaceState(history.state, "", url);
+        showArticles(firstOnly);
+      }
+
+      // A direct link to a paper always takes precedence over a saved filter.
+      function restoreArticles() {
+        const firstOnly = new URL(location.href).searchParams.get("author") === "first";
+        const target = journals.querySelector("li:target:not([data-first-author])");
+        if (firstOnly && target) {
+          setAuthorFilter(false);
+          target.scrollIntoView();
+        } else {
+          showArticles(firstOnly);
+        }
+      }
+
+      filter.addEventListener("change", () => setAuthorFilter(filter.checked));
+      window.addEventListener("hashchange", restoreArticles);
+      window.addEventListener("pageshow", restoreArticles);
+      filter.parentElement.hidden = false;
+      restoreArticles();
     </script>
   </body>
 </html>

@@ -98,18 +98,18 @@ a:hover {
   width: 132px;
   height: 132px;
   margin-bottom: 22px;
-  background: #2b2b2b;
+  position: relative;
+  background: white;
   border-radius: 50%;
   overflow: hidden;
 }
 
 .profile-photo {
-  display: block;
-  width: 100%;
-  height: 100%;
-  max-width: 100%;
-  object-fit: cover;
-  object-position: center;
+  position: absolute;
+  width: 93%;
+  height: auto;
+  top: -3%;
+  left: 3.5%;
 }
 
 .sidebar h1 {
@@ -177,25 +177,6 @@ a:hover {
   margin: 0 0 16px;
 }
 
-.section-header {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 24px;
-  margin-bottom: 10px;
-  border-bottom: 1px solid var(--line);
-}
-
-.section-header h2 {
-  margin: 0;
-  border-bottom: 0;
-}
-
-.section-header a {
-  flex: none;
-  font-size: 0.95rem;
-}
-
 #publications,
 #publications [id] {
   scroll-margin-top: 24px;
@@ -207,8 +188,39 @@ a:hover {
   line-height: 1.35;
 }
 
-.publication-heading:first-of-type {
-  margin-top: 24px;
+.journal-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin: 20px 0 6px;
+}
+
+.journal-heading h3 {
+  margin: 0;
+}
+
+.author-filter:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  gap: 8px;
+  color: var(--ink);
+  font-size: 0.94rem;
+  cursor: pointer;
+}
+
+.author-filter input {
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  accent-color: var(--link);
+  cursor: pointer;
+}
+
+.publication-year[hidden] {
+  display: none;
 }
 
 .publication-heading span {
@@ -243,7 +255,7 @@ a:hover {
   list-style: none;
 }
 
-.publication-list li + li {
+.publication-list li:not([hidden]) ~ li:not([hidden]) {
   margin-top: 24px;
 }
 
@@ -282,26 +294,6 @@ a:hover {
 .publication-list .venue {
   margin-top: 3px;
   color: var(--muted);
-}
-
-.publication-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 18px;
-  align-items: center;
-}
-
-.publication-list .publication-links {
-  margin-top: 5px;
-  font-size: 0.9rem;
-}
-
-.publication-links a {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  min-height: 26px;
-  font-weight: 500;
 }
 
 .publication-list li:target {
@@ -431,12 +423,6 @@ code {
     margin: 4px 18px 4px 0;
   }
 
-  .section-header {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 0;
-    padding-bottom: 8px;
-  }
 }
 
 @media (max-width: 560px) {
