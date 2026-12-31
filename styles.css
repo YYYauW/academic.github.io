@@ -177,6 +177,14 @@ a:hover {
   margin: 0 0 16px;
 }
 
+#about > p {
+  text-wrap: pretty;
+}
+
+#about > p:last-child {
+  margin-bottom: 0;
+}
+
 #publications,
 #publications [id] {
   scroll-margin-top: 24px;
